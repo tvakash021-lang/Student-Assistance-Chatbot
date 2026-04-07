@@ -1,0 +1,914 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hello", "Hi", "Hey", "Good morning", "Good evening"],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! Need help with something?",
+        "Hey! How can I support you?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Talk to you soon"],
+      "responses": [
+        "Goodbye! Feel free to return if you need more help.",
+        "Take care! I'm always here if you need assistance.",
+        "Bye for now! Come back anytime."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Much appreciated", "Thanks a lot"],
+      "responses": [
+        "You're welcome!",
+        "No problem at all — happy to help!",
+        "Anytime! Let me know if you have more questions.",
+        "Arika tou."
+      ]
+    },
+    {
+      "tag": "no_answer",
+      "patterns": ["Can you repeat that?", "I don't understand", "What do you mean?"],
+      "responses": [
+        "I'm sorry — could you please rephrase your question?",
+        "Let me try explaining that differently.",
+        "I'm here to help — can you tell me more?"
+      ]
+    },
+    {
+      "tag": "small_talk",
+      "patterns": ["How are you?", "What's up?", "Are you a real person?"],
+      "responses": [
+        "I'm just a chatbot, but I'm doing great! How can I help you?",
+        "I'm always here to assist you — what's on your mind?",
+        "I'm functioning optimally. Let's solve something together!"
+      ]
+    },
+{
+  "tag": "intro_to_ai",
+  "patterns": [
+    "What is Artificial Intelligence?","Tell me about AI","Give an introduction to AI", "what is ai?"],
+  "responses": [
+    "Artificial Intelligence (AI) is the branch of computer science that enables machines to simulate human intelligence like learning, reasoning, and problem solving.",
+    "AI is the ability of a computer to act like a human being by thinking and behaving rationally."
+  ]
+},
+{
+  "tag": "goals_of_ai",
+  "patterns": ["What are the goals of AI?","Why is AI developed?","AI objectives"],
+  "responses": [
+    "The goals of AI include replicating human intelligence, solving knowledge-intensive tasks, and building machines that can perform tasks requiring human-like intelligence.",
+    "AI aims to prove theorems, play chess, perform surgeries, and drive vehicles autonomously."
+  ]
+},
+{
+  "tag": "ai_agents",
+  "patterns": [
+    "What are the types of agents in AI?",
+    "List the types of AI agents",
+    "Explain AI agents"
+  ],
+  "responses": [
+    "AI agents include Simple Reflex Agents, Model-Based Reflex Agents, Goal-Based Agents, Utility-Based Agents, and Learning Agents.",
+    "Each type of agent varies in complexity and capability, from basic rule-following agents to those that learn and optimize behavior over time."
+  ]
+},
+{
+  "tag": "turing_test",
+  "patterns": [
+    "What is the Turing Test?",
+    "Explain Turing Test",
+    "Purpose of Turing Test in AI"
+  ],
+  "responses": [
+    "The Turing Test, proposed by Alan Turing, evaluates a machine’s ability to exhibit intelligent behavior indistinguishable from a human.",
+    "If a human cannot tell whether they are communicating with a machine or a person, the machine is said to have passed the test."
+  ]
+},
+{
+  "tag": "intelligent_agent_characteristics",
+  "patterns": [
+    "What are the characteristics of intelligent agents?",
+    "Describe properties of intelligent agents",
+    "Explain agent characteristics in AI"
+  ],
+  "responses": [
+    "Intelligent agents have characteristics such as situatedness, autonomy, adaptivity, and sociability.",
+    "They can perceive their environment, take actions without direct human control, learn from experiences, and interact with other agents or humans."
+  ]
+},
+{
+  "tag": "peas_description",
+  "patterns": [
+    "What is PEAS in AI?",
+    "Explain PEAS framework",
+    "Describe Performance, Environment, Actuators, and Sensors"
+  ],
+  "responses": [
+    "PEAS stands for Performance measure, Environment, Actuators, and Sensors. It is used to define a task environment for an intelligent agent.",
+    "PEAS helps in designing agents by identifying what they should perceive and how they should act."
+  ]
+},
+{
+  "tag": "environment_types",
+  "patterns": [
+    "What are types of environments in AI?",
+    "Explain different environments for agents",
+    "AI environment categories"
+  ],
+  "responses": [
+    "Environments can be fully or partially observable, deterministic or stochastic, episodic or sequential, static or dynamic, discrete or continuous, and known or unknown.",
+    "The type of environment determines the complexity of the agent design."
+  ]
+},
+{
+  "tag": "problem_solving_by_search",
+  "patterns": [
+    "What is problem solving by search in AI?",
+    "Explain search-based problem solving",
+    "AI search methods"
+  ],
+  "responses": [
+    "AI uses search algorithms to solve problems by exploring the state space from an initial state to a goal state using defined actions.",
+    "Search is a fundamental part of problem-solving agents in AI, enabling them to plan actions and reach objectives."
+  ]
+},
+{
+  "tag": "ai_water_jug_problem",
+  "patterns": [
+    "Explain the water jug problem in AI",
+    "What is the water jug example?",
+    "How is water jug problem solved using AI?"
+  ],
+  "responses": [
+    "The Water Jug Problem involves using two jugs of different capacities to measure an exact quantity of water, typically solved using state-space search.",
+    "It illustrates state-space representation and problem-solving using search operators like fill, pour, and empty."
+  ]
+},
+{
+  "tag": "uninformed_search_strategies",
+  "patterns": [
+    "What are uninformed search strategies?",
+    "Explain BFS and DFS",
+    "List blind search techniques"
+  ],
+  "responses": [
+    "Uninformed search strategies explore the search space without any domain-specific knowledge. These include BFS, DFS, UCS, DLS, and IDS.",
+    "They differ in how nodes are selected for expansion, affecting completeness, optimality, time, and space complexity."
+  ]
+},
+{
+  "tag": "informed_search_strategies",
+  "patterns": [
+    "What are informed search methods?",
+    "Explain heuristic-based search",
+    "What is A* search?"
+  ],
+  "responses": [
+    "Informed search strategies use domain knowledge or heuristics to make decisions. Common examples include Greedy Search and A* Search.",
+    "These methods aim to find solutions more efficiently by estimating the cost to reach the goal from a given node."
+  ]
+},
+{
+  "tag": "eight_puzzle_problem",
+  "patterns": [
+    "What is the 8-puzzle problem?",
+    "Explain 8 puzzle AI example",
+    "How is 8-puzzle solved in AI?"
+  ],
+  "responses": [
+    "The 8-puzzle problem consists of a 3x3 grid with 8 tiles and one blank space, aiming to arrange tiles in a specific order.",
+    "It's a classic problem used to demonstrate state-space search and informed search algorithms like A*."
+  ]
+},
+{
+  "tag": "n_queens_problem",
+  "patterns": [
+    "What is the N-Queens problem?",
+    "Explain 8 queens example in AI",
+    "How is N-Queens solved?"
+  ],
+  "responses": [
+    "The N-Queens problem involves placing N queens on an N×N chessboard so that no two queens attack each other.",
+    "This is a constraint satisfaction problem (CSP) and demonstrates the use of backtracking search."
+  ]
+},
+{
+  "tag": "toy_vs_real_world_problems",
+  "patterns": [
+    "What are toy problems in AI?",
+    "Difference between toy and real world problems",
+    "Explain real-world AI problems"
+  ],
+  "responses": [
+    "Toy problems are simplified, abstract problems used for learning and testing algorithms, like the 8-puzzle or vacuum cleaner problem.",
+    "Real-world problems include tasks like route finding, robot navigation, and protein design, with complex, dynamic environments."
+  ]
+},
+{
+  "tag": "route_finding_problem",
+  "patterns": [
+    "What is the route finding problem?",
+    "Explain AI route problem",
+    "How does AI solve travel problems?"
+  ],
+  "responses": [
+    "The route-finding problem involves finding the optimal path between locations, often solved using informed search algorithms.",
+    "It is commonly used in applications like GPS navigation and logistics."
+  ]
+},
+{
+  "tag": "travelling_salesperson_problem",
+  "patterns": [
+    "What is the TSP in AI?",
+    "Explain travelling salesperson problem",
+    "How does AI solve TSP?"
+  ],
+  "responses": [
+    "The Travelling Salesperson Problem requires visiting all cities exactly once and returning to the start with minimum cost.",
+    "It is an NP-hard problem and is solved using optimization techniques like heuristics and genetic algorithms."
+  ]
+},
+{
+  "tag": "robot_navigation",
+  "patterns": [
+    "How does robot navigation work in AI?",
+    "Explain robot pathfinding",
+    "AI in robot movement"
+  ],
+  "responses": [
+    "Robot navigation involves moving through a physical environment, often using a continuous state space and sensors.",
+    "Advanced algorithms allow robots to avoid obstacles and reach goals efficiently in dynamic environments."
+  ]
+},
+{
+  "tag": "assembly_sequencing",
+  "patterns": [
+    "What is assembly sequencing?",
+    "Explain automatic assembly in AI",
+    "AI in manufacturing"
+  ],
+  "responses": [
+    "Assembly sequencing involves finding the correct order to assemble parts of an object to avoid conflicts and ensure feasibility.",
+    "AI helps optimize this process in manufacturing and also in complex design tasks like protein folding."
+  ]
+},
+{
+  "tag": "internet_search",
+  "patterns": [
+    "How does AI help in internet search?",
+    "AI in web search",
+    "Explain AI-powered search engines"
+  ],
+  "responses": [
+    "AI enables intelligent web search by indexing, understanding query intent, ranking results, and even providing direct answers.",
+    "Techniques include natural language processing, machine learning, and semantic analysis."
+  ]
+},
+{
+  "tag": "search_algorithm_evaluation",
+  "patterns": [
+    "How are search algorithms evaluated?",
+    "Explain search performance metrics",
+    "What is completeness and optimality in search?"
+  ],
+  "responses": [
+    "Search algorithms are evaluated using completeness, optimality, time complexity, and space complexity.",
+    "These metrics determine whether the algorithm finds a solution, how good it is, and how efficiently it runs."
+  ]
+},
+{
+  "tag": "heuristic_function",
+  "patterns": [
+    "What is a heuristic function?",
+    "Explain heuristic in AI",
+    "Purpose of heuristic in search"
+  ],
+  "responses": [
+    "A heuristic function estimates the cost from a node to the goal in informed search. It's used to guide search more efficiently.",
+    "In A* search, the heuristic helps prioritize paths that are likely to reach the goal quickly."
+  ]
+},
+{
+  "tag": "adversarial_search",
+  "patterns": [
+    "What is adversarial search?",
+    "Explain AI game playing",
+    "How does minimax work?"
+  ],
+  "responses": [
+    "Adversarial search is used in games like chess where players compete against each other. It includes algorithms like Minimax and Alpha-Beta pruning.",
+    "These algorithms simulate the opponent’s moves and plan the best counter strategy."
+  ]
+},
+{
+  "tag": "local_search",
+  "patterns": [
+    "What is local search in AI?",
+    "Explain hill climbing",
+    "What is simulated annealing?"
+  ],
+  "responses": [
+    "Local search algorithms operate on a single state and move to neighboring states. Examples include Hill Climbing and Simulated Annealing.",
+    "They are useful for large or infinite state spaces where path is not important, only the solution."
+  ]
+},
+{
+  "tag": "rational_agent",
+  "patterns": [
+    "What is a rational agent?",
+    "Explain rationality in AI",
+    "How do agents decide actions?"
+  ],
+  "responses": [
+    "A rational agent selects actions that maximize its expected performance based on available knowledge.",
+    "Rationality depends on performance measures, prior knowledge, percept history, and available actions."
+  ]
+},
+    {
+      "tag": "acting_under_uncertainty",
+      "patterns": [
+        "What is acting under uncertainty?",
+        "Explain uncertainty in AI.",
+        "How do agents act without full knowledge?"
+      ],
+      "responses": [
+        "Agents act under uncertainty when they don't have complete knowledge about their environment. Probability theory helps manage this uncertainty."
+      ]
+    },
+    {
+      "tag": "bayesian_inference",
+      "patterns": [
+        "What is Bayesian inference?",
+        "Explain Bayesian reasoning.",
+        "How is Bayes' rule used in AI?"
+      ],
+      "responses": [
+        "Bayesian inference uses probabilities to represent uncertainty in knowledge. Bayes' Rule helps update beliefs based on new evidence."
+      ]
+    },
+    {
+      "tag": "naive_bayes_model",
+      "patterns": [
+        "What is a Naive Bayes model?",
+        "How does Naive Bayes work?",
+        "Explain Naive Bayes classification."
+      ],
+      "responses": [
+        "Naive Bayes is a probabilistic model assuming conditional independence between features given the class. It is often used in text classification."
+      ]
+    },
+    {
+      "tag": "bayesian_networks",
+      "patterns": [
+        "What are Bayesian Networks?",
+        "Define belief networks.",
+        "Explain Bayesian Network structure."
+      ],
+      "responses": [
+        "Bayesian Networks are graphical models that represent probabilistic relationships among variables using nodes and directed edges."
+      ]
+    },
+    {
+      "tag": "probability_theory",
+      "patterns": [
+        "What is probability theory in AI?",
+        "How does probability theory help with uncertainty?",
+        "Explain prior and conditional probability."
+      ],
+      "responses": [
+        "Probability theory is used to assign a numerical degree of belief to events in AI. Prior probability is the initial belief, while conditional probability updates beliefs with new evidence."
+      ]
+    },
+    {
+      "tag": "joint_probability",
+      "patterns": [
+        "What is joint probability?",
+        "Explain full joint probability distribution.",
+        "How do we compute joint probabilities?"
+      ],
+      "responses": [
+        "Joint probability is the probability of two or more events occurring together. A full joint distribution considers all combinations of variable values."
+      ]
+    },
+    {
+      "tag": "inference_methods",
+      "patterns": [
+        "What are inference methods in AI?",
+        "Explain inference by enumeration.",
+        "What is variable elimination?"
+      ],
+      "responses": [
+        "Inference methods in AI calculate probabilities of certain outcomes given evidence. Enumeration lists all possible outcomes, while variable elimination optimizes this process."
+      ]
+    },
+    {
+      "tag": "approximate_inference",
+      "patterns": [
+        "What is approximate inference?",
+        "Explain sampling methods in AI.",
+        "How does likelihood weighting work?"
+      ],
+      "responses": [
+        "Approximate inference uses sampling techniques like likelihood weighting and rejection sampling when exact inference is computationally expensive."
+      ]
+    },
+    {
+      "tag": "causal_networks",
+      "patterns": [
+        "What are causal networks?",
+        "Explain do-operator in causal inference.",
+        "How are actions represented in causal networks?"
+      ],
+      "responses": [
+        "Causal networks represent cause-effect relationships using directed graphs. The do-operator models interventions in the system."
+      ]
+    },
+    {
+      "tag": "os_definition",
+      "patterns": [
+        "What is an operating system(OS)?",
+        "Define operating system(OS).",
+        "Purpose of an operating system"
+      ],
+      "responses": [
+        "An operating system (OS) is system software that manages computer hardware, software resources, and provides common services for computer programs."
+      ]
+    },
+    {
+      "tag": "types_of_os",
+      "patterns": [
+        "What are the types of operating systems?",
+        "List different types of OS",
+        "Types of OS in computers"
+      ],
+      "responses": [
+        "The common types of operating systems include Batch OS, Time-sharing OS, Distributed OS, Network OS, and Real-Time OS."
+      ]
+    },
+    {
+      "tag": "process_vs_thread",
+      "patterns": [
+        "Difference between process and thread",
+        "What is a process and thread?",
+        "Explain process vs thread"
+      ],
+      "responses": [
+        "A process is an instance of a program in execution, while a thread is a lightweight subprocess that shares the same memory space as other threads within the same process."
+      ]
+    },
+    {
+      "tag": "scheduling_algorithms",
+      "patterns": [
+        "What are CPU scheduling algorithms?",
+        "Explain different scheduling algorithms",
+        "List types of CPU scheduling"
+      ],
+      "responses": [
+        "Common CPU scheduling algorithms include First-Come-First-Serve (FCFS), Shortest Job First (SJF), Round Robin (RR), and Priority Scheduling."
+      ]
+    },
+    {
+      "tag": "deadlock",
+      "patterns": [
+        "What is a deadlock in OS?",
+        "Explain deadlock with example",
+        "How does deadlock occur?"
+      ],
+      "responses": [
+        "A deadlock is a situation where a set of processes are blocked because each process is holding a resource and waiting for another resource acquired by another process."
+      ]
+    },
+    {
+      "tag": "memory_management",
+      "patterns": [
+        "What is memory management in OS?",
+        "Explain memory allocation techniques",
+        "How does OS manage memory?"
+      ],
+      "responses": [
+        "Memory management in OS is the function responsible for managing primary memory. It keeps track of each byte in memory and allocates/deallocates memory blocks."
+      ]
+    },
+    {
+      "tag": "file_system",
+      "patterns": [
+        "What is a file system in OS?",
+        "Explain different file systems",
+        "Types of file systems in operating systems"
+      ],
+      "responses": [
+        "A file system is a method used by OS to store and organize data. Examples include FAT, NTFS, ext3, ext4, and HFS."
+      ]
+    },
+    {
+      "tag": "virtual_memory",
+      "patterns": [
+        "What is virtual memory?",
+        "How does virtual memory work?",
+        "Use of virtual memory in OS"
+      ],
+      "responses": [
+        "Virtual memory is a memory management technique that gives an application the impression it has contiguous working memory while physically it may be fragmented."
+      ]
+    },
+    {
+      "tag": "dbms_definition",
+      "patterns": [
+        "What is DBMS?",
+        "Define database management system",
+        "Purpose of DBMS"
+      ],
+      "responses": [
+        "A Database Management System (DBMS) is software that helps in storing, retrieving, and managing data in databases efficiently."
+      ]
+    },
+    {
+      "tag": "types_of_dbms",
+      "patterns": [
+        "What are the types of DBMS?",
+        "List different types of DBMS",
+        "Different kinds of database management systems"
+      ],
+      "responses": [
+        "The main types of DBMS are Hierarchical, Network, Relational, and Object-oriented DBMS."
+      ]
+    },
+    {
+      "tag": "rdbms_vs_dbms",
+      "patterns": [
+        "Difference between DBMS and RDBMS",
+        "What is the difference between DBMS and RDBMS?",
+        "DBMS vs RDBMS"
+      ],
+      "responses": [
+        "DBMS manages data as files while RDBMS manages data in tables. RDBMS supports relational integrity and is more powerful."
+      ]
+    },
+    {
+      "tag": "sql_definition",
+      "patterns": [
+        "What is SQL?",
+        "Define SQL",
+        "Purpose of SQL in DBMS"
+      ],
+      "responses": [
+        "SQL stands for Structured Query Language. It is used to communicate with and manipulate databases."
+      ]
+    },
+    {
+      "tag": "normalization",
+      "patterns": [
+        "What is normalization?",
+        "Explain normalization in DBMS",
+        "Why normalization is used?"
+      ],
+      "responses": [
+        "Normalization is the process of organizing data to minimize redundancy and improve data integrity in a database."
+      ]
+    },
+    {
+      "tag": "acid_properties",
+      "patterns": [
+        "What are ACID properties?",
+        "Explain ACID in DBMS",
+        "What does ACID stand for?"
+      ],
+      "responses": [
+        "ACID stands for Atomicity, Consistency, Isolation, and Durability. These properties ensure reliable processing of database transactions."
+      ]
+    },
+    {
+      "tag": "joins_in_sql",
+      "patterns": [
+        "What are joins in SQL?",
+        "Explain types of joins",
+        "Difference between inner and outer join"
+      ],
+      "responses": [
+        "Joins in SQL are used to combine rows from two or more tables. Common types are INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN."
+      ]
+    },
+    {
+      "tag": "primary_foreign_key",
+      "patterns": [
+        "What is a primary key?",
+        "Define foreign key",
+        "Difference between primary key and foreign key"
+      ],
+      "responses": [
+        "A primary key uniquely identifies a record in a table. A foreign key is a field that refers to the primary key in another table."
+      ]
+    },
+    {
+      "tag": "data_models",
+      "patterns": [
+        "What are data models in DBMS?",
+        "Explain different data models",
+        "Types of data models"
+      ],
+      "responses": [
+        "Data models in DBMS include Hierarchical, Network, Relational, and Object-oriented models, each representing data in a different structure."
+      ]
+    },
+    {
+      "tag": "er_model",
+      "patterns": [
+        "What is an ER model?",
+        "Explain Entity Relationship model",
+        "Purpose of ER diagram"
+      ],
+      "responses": [
+        "An ER model is used to visually represent the structure of a database. It shows entities, attributes, and the relationships among them."
+      ]
+    },
+    {
+      "tag": "network_definition",
+      "patterns": [
+        "What is a computer network?",
+        "Define computer network",
+        "Purpose of a computer network"
+      ],
+      "responses": [
+        "A computer network is a group of interconnected computers that can communicate and share resources like files, printers, and internet access."
+      ]
+    },
+    {
+      "tag": "types_of_networks",
+      "patterns": [
+        "What are the types of computer networks?",
+        "Explain LAN, MAN, WAN",
+        "List types of networks"
+      ],
+      "responses": [
+        "The main types of networks are LAN (Local Area Network), MAN (Metropolitan Area Network), and WAN (Wide Area Network)."
+      ]
+    },
+    {
+      "tag": "osi_model",
+      "patterns": [
+        "What is the OSI model?",
+        "Explain OSI layers",
+        "What are the 7 layers of the OSI model?"
+      ],
+      "responses": [
+        "The OSI model is a 7-layer framework for network communication. The layers are: Physical,Data Link, Network, Transport, Session, Presentation, and Application."
+      ]
+    },
+    {
+      "tag": "tcp_ip_model",
+      "patterns": [
+        "Explain TCP/IP model",
+        "What is the TCP/IP protocol suite?",
+        "Difference between OSI and TCP/IP"
+      ],
+      "responses": [
+        "The TCP/IP model has four layers: Network Interface, Internet, Transport, and Application. It is the foundational protocol suite for the internet."
+      ]
+    },
+    {
+      "tag": "ip_address",
+      "patterns": [
+        "What is an IP address?",
+        "Explain types of IP addresses",
+        "What are IPv4 and IPv6?"
+      ],
+      "responses": [
+        "An IP address is a unique identifier for a device on a network. IPv4 uses 32 bits, while IPv6 uses 128 bits to address devices."
+      ]
+    },
+    {
+      "tag": "mac_address",
+      "patterns": [
+        "What is a MAC address?",
+        "Explain MAC vs IP address",
+        "Purpose of MAC address"
+      ],
+      "responses": [
+        "A MAC address is a unique identifier assigned to network interfaces for communications at the data link layer of a network segment."
+      ]
+    },
+    {
+      "tag": "network_topologies",
+      "patterns": [
+        "What are network topologies?",
+        "Types of network topology",
+        "Explain bus, star, and ring topology"
+      ],
+      "responses": [
+        "Network topology refers to the layout of a network. Common topologies include Bus, Star, Ring, Mesh, and Hybrid."
+      ]
+    },
+    {
+      "tag": "dns",
+      "patterns": [
+        "What is DNS?",
+        "Explain domain name system",
+        "Purpose of DNS in networking"
+      ],
+      "responses": [
+        "DNS stands for Domain Name System. It translates domain names like www.example.com into IP addresses that computers use to identify each other."
+      ]
+    },
+    {
+      "tag": "firewall",
+      "patterns": [
+        "What is a firewall?",
+        "Explain firewall in computer networks",
+        "Purpose of firewalls"
+      ],
+      "responses": [
+        "A firewall is a network security system that monitors and controls incoming and outgoing network traffic based on predetermined security rules."
+      ]
+    },
+    {
+      "tag": "network_devices",
+      "patterns": [
+        "What are networking devices?",
+        "Explain hub, switch, and router",
+        "List common network devices"
+      ],
+      "responses": [
+        "Common networking devices include hubs, switches, routers, modems, and access points. Each plays a specific role in connecting and managing devices in a network."
+      ]
+    },
+  {
+    "tag": "sdlc",
+    "patterns": [
+      "What is SDLC?",
+      "Explain the software development life cycle.",
+      "Phases of SDLC?"
+    ],
+    "responses": [
+      "SDLC stands for Software Development Life Cycle. It is a process followed for a software project, consisting of a detailed plan describing how to develop, maintain, replace, and alter or enhance specific software. Common phases include Requirements, Design, Implementation, Testing, Deployment, and Maintenance."
+    ]
+  },
+  {
+    "tag": "agile_methodology",
+    "patterns": [
+      "What is Agile?",
+      "Explain Agile methodology.",
+      "Agile vs Waterfall?"
+    ],
+    "responses": [
+      "Agile is a software development methodology that emphasizes iterative development, collaboration, and customer feedback. Unlike the Waterfall model, Agile promotes flexible planning and delivery through small, incremental changes."
+    ]
+  },
+  {
+    "tag": "design_patterns",
+    "patterns": [
+      "What are design patterns?",
+      "Explain types of design patterns.",
+      "Why use design patterns in software engineering?"
+    ],
+    "responses": [
+      "Design patterns are typical solutions to common problems in software design. They are best practices used by experienced developers. Examples include Singleton, Factory, Observer, and Strategy patterns."
+    ]
+  },
+  {
+    "tag": "version_control",
+    "patterns": [
+      "What is version control?",
+      "Explain Git.",
+      "How does version control help in software development?"
+    ],
+    "responses": [
+      "Version control is a system that records changes to a file or set of files over time. Git is a popular version control system that allows multiple developers to collaborate on projects, track changes, and revert to previous versions if needed."
+    ]
+  },
+  {
+    "tag": "devops",
+    "patterns": [
+      "What is DevOps?",
+      "Explain DevOps lifecycle.",
+      "Why use DevOps?"
+    ],
+    "responses": [
+      "DevOps is a set of practices that combines software development (Dev) and IT operations (Ops). It aims to shorten the system development life cycle and provide continuous delivery with high software quality."
+    ]
+  },
+  {
+    "tag": "software_testing",
+    "patterns": [
+      "What is software testing?",
+      "Types of software testing?",
+      "Why is testing important?"
+    ],
+    "responses": [
+      "Software testing is the process of evaluating a software application to ensure it meets the required results and is free of bugs. It includes types like Unit Testing, Integration Testing, System Testing, and Acceptance Testing."
+    ]
+  },
+  {
+    "tag": "requirements_engineering",
+    "patterns": [
+      "What is requirements engineering?",
+      "Explain requirements gathering.",
+      "Why are requirements important in software engineering?"
+    ],
+    "responses": [
+      "Requirements engineering is the process of defining, documenting, and maintaining software requirements. It involves identifying stakeholders' needs and ensuring the software meets those needs."
+    ]
+  },
+  {
+    "tag": "uml_diagrams",
+    "patterns": [
+      "What are UML diagrams?",
+      "Explain different UML diagrams.",
+      "Why use UML in software design?"
+    ],
+    "responses": [
+      "UML (Unified Modeling Language) diagrams are standardized diagrams used to visualize the design of a system. Common types include Class Diagrams, Use Case Diagrams, Sequence Diagrams, and Activity Diagrams."
+    ]
+  },
+  {
+    "tag": "compiler_design",
+    "patterns": [
+      "What is compiler design?",
+      "Explain the phases of compiler design.",
+      "Why is compiler design important?"
+    ],
+    "responses": [
+      "Compiler design involves creating software that translates source code written in a high-level programming language into machine code. It includes various phases such as lexical analysis, syntax analysis, semantic analysis, optimization, and code generation."
+    ]
+  },
+  {
+    "tag": "lexical_analysis",
+    "patterns": [
+      "What is lexical analysis?",
+      "Explain lexical analyzer.",
+      "Role of lexer in compiler?"
+    ],
+    "responses": [
+      "Lexical analysis is the first phase of a compiler. It processes the source code to produce tokens. The lexical analyzer (lexer) breaks the input into meaningful lexemes like keywords, operators, and identifiers."
+    ]
+  },
+  {
+    "tag": "syntax_analysis",
+    "patterns": [
+      "What is syntax analysis?",
+      "Explain parsing in compiler.",
+      "What is a parser?"
+    ],
+    "responses": [
+      "Syntax analysis is the second phase of a compiler. It checks the source code for grammatical structure using a parser and generates a parse tree. It ensures the code follows the rules of the programming language."
+    ]
+  },
+  {
+    "tag": "semantic_analysis",
+    "patterns": [
+      "What is semantic analysis?",
+      "Purpose of semantic analysis in compiler?",
+      "How does semantic analyzer work?"
+    ],
+    "responses": [
+      "Semantic analysis is the phase where the compiler adds semantic information to the parse tree and checks for semantic errors. It ensures that declarations and statements of the program are semantically correct."
+    ]
+  },
+  {
+    "tag": "intermediate_code_generation",
+    "patterns": [
+      "What is intermediate code generation?",
+      "Why use intermediate code in compiler?",
+      "Explain intermediate representation."
+    ],
+    "responses": [
+      "Intermediate code generation is a phase where the compiler converts the syntax tree into an intermediate representation. This makes optimization and target code generation easier and more effective."
+    ]
+  },
+  {
+    "tag": "code_optimization",
+    "patterns": [
+      "What is code optimization?",
+      "Explain optimization in compiler.",
+      "Why is code optimization important?"
+    ],
+    "responses": [
+      "Code optimization improves the intermediate code so that faster-running machine code can be generated. It aims to reduce resource usage and improve performance without changing the output."
+    ]
+  },
+  {
+    "tag": "code_generation",
+    "patterns": [
+      "What is code generation in compiler?",
+      "How is target code generated?",
+      "Explain the final phase of compiler."
+    ],
+    "responses": [
+      "Code generation is the final phase of a compiler where the optimized intermediate code is translated into the target machine code. This output is executable on the desired hardware."
+    ]
+  },
+  {
+    "tag": "symbol_table",
+    "patterns": [
+      "What is a symbol table?",
+      "Role of symbol table in compiler?",
+      "How does compiler use symbol table?"
+    ],
+    "responses": [
+      "A symbol table is a data structure used by the compiler to store information about variables, functions, objects, classes, etc. It is used throughout different phases to verify semantics and generate correct code."
+    ]
+  }
+]
+}

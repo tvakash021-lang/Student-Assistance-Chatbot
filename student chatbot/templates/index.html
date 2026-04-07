@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Assistance Chatbot</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f1f4f9;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    #chat-container {
+      width: 100%;
+      max-width: 600px;
+      height: 80vh; /* Makes it tall and stable */
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    #chat-header {
+      background-color: #4a69bd;
+      color: white;
+      padding: 16px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    #chat-log {
+      flex: 1;
+      padding: 16px;
+      overflow-y: auto;
+      background-color: #f9f9f9;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .message-row {
+      display: flex;
+    }
+
+    .message {
+      padding: 12px 16px;
+      border-radius: 20px;
+      max-width: 70%;
+      font-size: 15px;
+      line-height: 1.5;
+      word-wrap: break-word;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .user .message {
+      background-color: #d1e7dd;
+      margin-left: auto;
+      text-align: right;
+    }
+
+    .bot .message {
+      background-color: #e2e3e5;
+      margin-right: auto;
+      text-align: left;
+    }
+
+    #input-area {
+      display: flex;
+      border-top: 1px solid #ddd;
+      padding: 10px;
+    }
+
+    #user-input {
+      flex: 1;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #4a69bd;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      margin-left: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #3b59a8;
+    }
+  </style>
+</head>
+<body>
+  <div id="chat-container">
+    <div id="chat-header">🎓 Student Assistance Chatbot</div>
+    <div id="chat-log"></div>
+    <div id="input-area">
+      <input type="text" id="user-input" placeholder="Ask me something..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script>
+    function sendMessage() {
+      const input = document.getElementById("user-input");
+      const chatLog = document.getElementById("chat-log");
+      const message = input.value.trim();
+
+      if (!message) return;
+
+      const userRow = document.createElement("div");
+      userRow.className = "message-row user";
+
+      const userMsg = document.createElement("div");
+      userMsg.className = "message";
+      userMsg.innerText = message;
+
+      userRow.appendChild(userMsg);
+      chatLog.appendChild(userRow);
+
+      fetch("/get", {
+        method: "POST",
+        body: new URLSearchParams({ msg: message }),
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded"
+        }
+      })
+        .then(response => response.text())
+        .then(data => {
+          const botRow = document.createElement("div");
+          botRow.className = "message-row bot";
+
+          const botMsg = document.createElement("div");
+          botMsg.className = "message";
+          botMsg.innerText = data;
+
+          botRow.appendChild(botMsg);
+          chatLog.appendChild(botRow);
+          input.value = "";
+          chatLog.scrollTop = chatLog.scrollHeight;
+        });
+    }
+
+    document.getElementById("user-input").addEventListener("keypress", function (e) {
+      if (e.key === "Enter") {
+        sendMessage();
+      }
+    });
+  </script>
+</body>
+</html>
